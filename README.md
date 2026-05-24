@@ -1,0 +1,1 @@
+# winxfy-privacy-policy
